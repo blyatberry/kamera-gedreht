@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android Studio captures
+captures/
+
+# Android Studio profile data
+.cxx/
+
+# Lokale Android SDK tools (im Repo lagen sie zum Testen)
+platform-tools/
+platform-tools_*.zip
+
+# Output-Verzeichnisse
+output/
+release/
+
+# Word-Dokumente (lokal generiert)
+*.docx
+
+# Sonstiges
+*.log
+*.tmp
+*.bak
+*.swp
+*~
